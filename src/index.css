@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  direction: rtl;
+}
+
+/* Custom RTL adjustments */
+.rtl-grid {
+  direction: rtl;
+}
+
+/* Fix for form inputs in RTL */
+input, textarea, select {
+  text-align: right;
+}
+
+input[type="number"] {
+  text-align: left;
+}
+
+/* Table adjustments for RTL */
+table {
+  direction: rtl;
+}
+
+th, td {
+  text-align: right;
+}
