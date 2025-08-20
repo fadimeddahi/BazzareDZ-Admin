@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import ProductCreate from "./components/Productcreate";
 import ProductBulkCreate from "./components/ProductBulkCreate";
+import CategoryCreate from "./components/CategoryCreate";
 import OrdersList from "./components/Orderslist";
 import Register from "./components/Register";
 import Login from "./components/Login";
@@ -33,6 +34,8 @@ function App() {
                   تسجيل الخروج
                 </button>
               </div>
+              <CategoryCreate />
+              <div className="my-10" />
               <ProductCreate />
               <div className="my-10" />
               <ProductBulkCreate />
